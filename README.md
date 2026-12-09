@@ -9,7 +9,7 @@ A boilerplate template to get started with GTK, Rust, Meson, Flatpak made for GN
 ![Main window](data/resources/screenshots/screenshot1.png "Main window")
 </div>
 
-## What does it contains?
+## What does it contain?
 
 - A simple window with a headerbar
 - Bunch of useful files that you SHOULD ship with your application on Linux:
@@ -26,13 +26,13 @@ A boilerplate template to get started with GTK, Rust, Meson, Flatpak made for GN
 - Gitlab CI to produce flatpak nightlies
 - i18n support
 
-## How to init a project ?
+## How to initiate a project?
 
-The template ships a simple python script to init a project easily. It asks you a few questions and replaces & renames all the necessary files.
+The template ships a simple python script to initiate a project easily. It asks you a few questions and replaces & renames all the necessary files.
 
 The script requires having `git` installed on your system.
 
-If you clone this repository, you can run it with:
+If you cloned this repository, you can run it with:
 
 ```shell
 python3 create-project.py
@@ -72,7 +72,7 @@ nix build . --show-trace
 
 ## Running the project
 
-Once the project is build, run the command below. Replace `<application_id>` and `<project_name>` with the values you entered during project creation. Please note that these commands are just for demonstration purposes. Normally this would be handled by your IDE, such as GNOME Builder or VS Code with the Flatpak extension.
+Once the project is built, run the command below. Replace `<application_id>` and `<project_name>` with the values you entered during project creation. Please note that these commands are just for demonstration purposes. Normally this would be handled by your IDE, such as GNOME Builder or VS Code with the Flatpak extension.
 
 ```shell
 flatpak-builder --run flatpak_app build-aux/<application_id>.Devel.json <project_name>
